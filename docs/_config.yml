@@ -1,0 +1,71 @@
+# Jekyll configuration for DOMSpec documentation
+
+title: DOMSpec Documentation
+description: Open-source DOM specifications and taxonomy for modern web development
+baseurl: ""
+url: "https://domspec.github.io"
+repository: domspec/welcome
+
+# Theme settings
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jemoji
+
+# Collections
+collections:
+  journey:
+    output: true
+    permalink: /journey/:name
+  taxonomy:
+    output: true
+    permalink: /taxonomy/:name
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "journey"
+    values:
+      layout: "post"
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Markdown settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Social
+twitter:
+  username: trakfox
+  card: summary
+
+# Analytics (add your tracking ID when ready)
+google_analytics: 
+
+# Navigation
+navigation:
+  - title: Home
+    url: /
+  - title: Getting Started
+    url: /getting-started
+  - title: Taxonomy
+    url: /taxonomy
+  - title: Journey
+    url: /journey
+  - title: GitHub
+    url: https://github.com/domspec/welcome

@@ -1,0 +1,35 @@
+{
+    "name": "@domspec/welcome",
+    "version": "1.0.0",
+    "description": "Welcome to DOMSpec - Open source DOM specifications and taxonomy",
+    "homepage": "https://domspec.github.io",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/domspec/welcome.git"
+    },
+    "keywords": [
+      "domspec",
+      "dom",
+      "taxonomy",
+      "web-standards",
+      "typescript"
+    ],
+    "author": "Jetro Olowole <jetroolowole@trakfox.com>",
+    "license": "MIT",
+    "bugs": {
+      "url": "https://github.com/domspec/welcome/issues"
+    },
+    "scripts": {
+      "build:docs": "bundle exec jekyll build",
+      "serve:docs": "bundle exec jekyll serve",
+      "test": "echo 'No tests yet'",
+      "lint": "eslint . --ext .ts,.tsx",
+      "format": "prettier --write \"**/*.{ts,tsx,md,json}\""
+    },
+    "devDependencies": {
+      "@types/node": "^20.0.0",
+      "eslint": "^8.57.0",
+      "prettier": "^3.2.5",
+      "typescript": "^5.8.3"
+    }
+  }
